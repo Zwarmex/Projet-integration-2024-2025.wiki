@@ -12,14 +12,14 @@ Gaspard Derruine |MonsieurLoki | [Lien US] |
 ## Nom du projet 
 ## Idée du projet
 
-## lien vers le résumé des activités
+## Lien vers le résumé des activités
 
-## lien vers l'application
+## Lien vers l'application
 
-## lien vers le gestionnaire de sources
+## Lien vers le gestionnaire de sources
 
-## lien vers le gestionnaire de tâches
+## Lien vers le gestionnaire de tâches
 
 https://github.com/users/Zwarmex/projects/4 
 
-## lien vers le gestionnaire de temps
+## Lien vers le gestionnaire de temps

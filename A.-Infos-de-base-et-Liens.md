@@ -3,10 +3,12 @@
 Nom | Pseudo Github | 
 --- | ------------- | 
 Lilian Devroye | Chicagolil | 
-Maxime Malpica | MaximeMalpica | 
+Édouard Adam  | EdouardADM | 
 Léon De Ryckel | leonderyckel | 
-Sean Vergauwen | sean-vr93 | 
-
+Thibault Delime | DelimeThibault| 
+Julien Pollart|  Zwarmex |
+Louis Abraham ||
+Gaspard Derruine |MonsieurLoki |
 ## Nom du projet 
 ## Idée du projet
 

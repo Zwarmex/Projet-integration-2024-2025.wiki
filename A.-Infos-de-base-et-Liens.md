@@ -1,4 +1,4 @@
-### Membres du groupe + nom du projet + idée du projet
+## Membres du groupe 
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
@@ -7,7 +7,8 @@ Maxime Malpica | MaximeMalpica | [Lien US] | [Lien US]
 Léon De Ryckel | leonderyckel | [Lien US] | [Lien US] 
 Sean Vergauwen | sean-vr93 | [Lien US] | [Lien US] 
 
-
+## Nom du projet 
+## Idée du projet
 
 B. lien vers le résumé des activités
 

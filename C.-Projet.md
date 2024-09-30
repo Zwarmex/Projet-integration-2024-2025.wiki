@@ -1,6 +1,7 @@
 ## A. Description textuelle complète 
 Le projet SmartPaws vise à créer un distributeur de croquettes et d'eau connecté, intelligent et automatisé, destiné aux propriétaires d'animaux de compagnie. Ce distributeur innovant offre plusieurs fonctionnalités avancées, telles que le contrôle à distance via une application web, la distribution automatique de nourriture et d'eau, ainsi qu'une approche unique pour inciter l'animal à interagir avec le dispositif de manière ludique et éducative. Le distributeur traitera aussi un ensemble de données afin de fournir au propriétaire une analyse comportementale de l'animal et éventuellement le prévenir en cas d'anomalie qui pourrait traduire par un soucis de santé. 
- 
+### Fonctionnalités Principales 
+### Aspect Techniques 
 
 ## A' Maquettes ou schémas en support
 ### Modèle conceptuel 
@@ -11,5 +12,6 @@ ces schémas/modèles ne sont pas du tout définitif,il sera évoluera conséque
 
 
 ## B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
+### Ce qui rend SmartPaws unique
 
 ## C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)

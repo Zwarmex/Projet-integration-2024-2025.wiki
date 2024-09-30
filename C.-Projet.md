@@ -1,6 +1,6 @@
-## A. Description textuelle complète permettant de BIEN comprendre l'objectif du projet
+## A. Description textuelle complète 
 
-## A (suite). Maquettes ou schémas en support
+## A' Maquettes ou schémas en support
 
 ## B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
 

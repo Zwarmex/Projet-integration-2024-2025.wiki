@@ -3,10 +3,11 @@ Le projet SmartPaws vise à créer un distributeur de croquettes et d'eau connec
  
 
 ## A' Maquettes ou schémas en support
+### Modèle conceptuel 
 ![schéma1](https://github.com/user-attachments/assets/2c47f448-8ee4-402c-a32f-362d6cab2c0a)
-
+### Modèle technique
 ### !!!WARNING!!!
-ce schéma/modèle n'est pas du tout définitif,il sera évoluera conséquemment en fonction des contraintes matérielles/techniques qui arrvieront durant le projet
+ces schémas/modèles ne sont pas du tout définitif,il sera évoluera conséquemment en fonction des contraintes matérielles/techniques qui arrvieront durant le projet
 
 
 ## B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes

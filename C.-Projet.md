@@ -1,7 +1,7 @@
-A. Description textuelle complète permettant de BIEN comprendre l'objectif du projet
+## A. Description textuelle complète permettant de BIEN comprendre l'objectif du projet
 
-A (suite). Maquettes ou schémas en support
+## A (suite). Maquettes ou schémas en support
 
-B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
+## B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
 
-C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)
+## C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)

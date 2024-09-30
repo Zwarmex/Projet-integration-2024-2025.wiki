@@ -10,6 +10,7 @@ Julien Pollart|  Zwarmex |[Lien US] |
 Louis Abraham ||[Lien US] |
 Gaspard Derruine |MonsieurLoki | [Lien US] |
 ## Nom du projet 
+### SmartPaws
 
 ## Idée du projet
 

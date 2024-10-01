@@ -1,10 +1,24 @@
 ## Description textuelle complète 
+
 Le projet SmartPaws vise à créer un distributeur de croquettes et d'eau connecté, intelligent et automatisé, destiné aux propriétaires d'animaux de compagnie. Ce distributeur innovant offre plusieurs fonctionnalités avancées, telles que le contrôle à distance via une application web, la distribution automatique de nourriture et d'eau, ainsi qu'une approche unique pour inciter l'animal à interagir avec le dispositif de manière ludique et éducative. Le distributeur traitera aussi un ensemble de données afin de fournir au propriétaire une analyse comportementale de l'animal et éventuellement le prévenir en cas d'anomalie qui pourrait traduire par un soucis de santé. 
 ### Fonctionnalités Principales 
+
 #### 1. Distribution Automatique de Croquettes et d'Eau :
-Grâce à des capteurs de poids, on va venir peser les gamelles et de ce fait détecter si la gamelle est vide ou si le niveau d'eau est bas. Lorsque on atteint un certain seuil, le distributeur remplit automatiquement les gamelle avec des croquettes / de l'eau (quantité réglable par le propriétaire pour l'aligner au gabarit de l'animal) 
+
+Grâce à des capteurs de poids, on va venir peser les gamelles et de ce fait détecter si la gamelle est vide ou si le niveau d'eau est bas. Lorsque on atteint un certain seuil, le distributeur remplit automatiquement les gamelle avec des croquettes / de l'eau (quantité réglable par le propriétaire pour l'aligner au gabarit de l'animal). On s'assure ainsi que l'animal ne manque pas de nourriture et d'hydratation 
+Un mode "voyage" permet au propriétaire de configurer des horaires de distribution automatique pour s'assurer que l'animal est nourri à intervalles régulier, même en son absence. 
+
 #### 2. Contrôle à Distance via une Application Web :
-#### 3. Système d'Incitation avec Bouton de Friandise :
+
+Grâce à une interface web conviviale, les propriétaires peuvent contrôler et surveiller le distributeur de n'importe où. Ils ont la possibilité de déclencher manuellement la distribution de croquettes ou d'eau, de vérifier les niveaux de stock, et de configurer les paramètres du distributeur.
+C'est ici aussi que le propriétaire pourra consulter un rapport sur les habitudes alimentaires de l'animal 
+L'application envoie des notifications lorsque le niveau de croquettes ou d'eau dans le distributeur est bas, pour permettre au propriétaire de reremplir rapidement les stocks.
+
+#### 3. Système d'Incitation avec Bouton de Friandise 
+
+On a une fonctionnalité de stimulation et d'incitation de l'animal, c'est l'ajout d'un bouton connecté que l'animal peut actionner lui-même pour obtenir des friandises. Cela encourage l'animal à interagir avec le distributeur de manière autonome et renforce les comportements positifs.
+Néanmoins, dans un soucis de santé, le nombre de friandises distribuées par jour est limité.(la limite peut être ajustée par le propriétaire) 
+
 #### 4. Collecte et Analyse des Données Comportementales :
 #### 5. Connectivité et Sécurité : 
 ### Aspect Techniques 

@@ -7,7 +7,7 @@
 
 Le projet peut satisfaire les besoins d'un panel relativement large de type de personnes ayant chacun des problématiques spécifiques : 
 
-### * Propriétaires d'animaux de compagnie occupés
+* ### Propriétaires d'animaux de compagnie occupés
 
 * Il existe plein de raisons de ne pas être chez soi, voyage, travail à plein temps, emploi du temps chargé. Ces personnes n'ont pas la garantie de pouvoir nourrir leur animal à des heures régulières. 
 

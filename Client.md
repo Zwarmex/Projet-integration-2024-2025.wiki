@@ -17,7 +17,7 @@ Le projet peut satisfaire les besoins d'un panel relativement large de type de p
 
 * Ce groupe est constitué de personnes qui prêtent une attention particulière à l’alimentation et à la santé de leur animal et  veulent surveiller de près les habitudes alimentaires de leur compagnon.
 
-* **Besoin** : Un système capable de distribuer des portions précises et de suivre la consommation de croquettes et d'eau. De plus, grâce à une analyse comportementale des habitudes alimentaires de l'animal, cela permet réagir rapidement et de prendre en charge médicalement ce dernier si une anomalie est détectée grâce à la collecte de données.
+* *Besoin* : Un système capable de distribuer des portions précises et de suivre la consommation de croquettes et d'eau. De plus, grâce à une analyse comportementale des habitudes alimentaires de l'animal, cela permet réagir rapidement et de prendre en charge médicalement ce dernier si une anomalie est détectée grâce à la collecte de données.
 
 ### Propriétaires d'animaux qui souhaitent stimuler leur animal
 

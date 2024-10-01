@@ -2,6 +2,22 @@
 
 ## B. Desciption des utilisateurs cibles
 
+Le projet peut satisfaire les besoins d'un panel relativement large de type de personnes ayant chacun des problématiques spécifiques : 
+
+### Propriétaires d'animaux de compagnie occupés
+
+### Propriétaires d'animaux soucieux de la santé de leur compagnon
+
+### Propriétaires d'animaux qui souhaitent stimuler leur animal
+
+### Personnes âgées ou à mobilité réduite
+
+### Gérants de pensions, refuges, ou cliniques vétérinaires
+
+### Des curieux qui s'intéressent à l'IoT 
+
+
+
 ## C. Liste des réunions avec le client + liste des questions préparées pour ces réunions + prises de notes de ces réunions
 
 Réunions Datées | Questions | Feedback |

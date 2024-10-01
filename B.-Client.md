@@ -1,6 +1,6 @@
-## A. Description du client
+# A. Description du client
 
-## B. Desciption des utilisateurs cibles
+# B. Desciption des utilisateurs cibles
 
 Le projet peut satisfaire les besoins d'un panel relativement large de type de personnes ayant chacun des problématiques spécifiques : 
 
@@ -18,7 +18,7 @@ Le projet peut satisfaire les besoins d'un panel relativement large de type de p
 
 
 
-## C. Liste des réunions avec le client + liste des questions préparées pour ces réunions + prises de notes de ces réunions
+# C. Liste des réunions avec le client + liste des questions préparées pour ces réunions + prises de notes de ces réunions
 
 Réunions Datées | Questions | Feedback |
 --- | ------------- | ---------------- |

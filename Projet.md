@@ -43,7 +43,7 @@ En cas de coupure de connexion, le distributeur continue de fonctionner automati
 ![schéma1](https://github.com/user-attachments/assets/2c47f448-8ee4-402c-a32f-362d6cab2c0a)
 ### Modèle technique
 ### !!!WARNING!!!
-ces schémas/modèles ne sont pas du tout définitif,il sera évoluera conséquemment en fonction des contraintes matérielles/techniques qui arrvieront durant le projet
+ces schémas/modèles ne sont pas du tout définitif,il évoluera conséquemment en fonction des contraintes matérielles/techniques qui arrvieront durant le projet
 
 
 ## Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes

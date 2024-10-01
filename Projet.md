@@ -11,7 +11,7 @@ Un mode "voyage" permet au propriétaire de configurer des horaires de distribut
 #### 2. Contrôle à Distance via une Application Web :
 
 Grâce à une interface web conviviale, les propriétaires peuvent contrôler et surveiller le distributeur de n'importe où. Ils ont la possibilité de déclencher manuellement la distribution de croquettes ou d'eau, de vérifier les niveaux de stock, et de configurer les paramètres du distributeur.
-C'est ici aussi que le propriétaire pourra consulter un rapport sur les habitudes alimentaires de l'animal 
+C'est ici aussi que le propriétaire pourra consulter un rapport sur les habitudes alimentaires de l'animalK.
 L'application envoie des notifications lorsque le niveau de croquettes ou d'eau dans le distributeur est bas, pour permettre au propriétaire de reremplir rapidement les stocks.
 
 #### 3. Système d'Incitation avec Bouton de Friandise 
@@ -20,8 +20,23 @@ On a une fonctionnalité de stimulation et d'incitation de l'animal, c'est l'ajo
 Néanmoins, dans un soucis de santé, le nombre de friandises distribuées par jour est limité.(la limite peut être ajustée par le propriétaire) 
 
 #### 4. Collecte et Analyse des Données Comportementales :
+
+Smartpaws collecte des données sur les habitudes alimentaires de l'animal, ainsi que sur son utilisation du bouton de friandises. Ces données sont analysées pour détecter tout changement de comportement, comme une diminution soudaine de l'appétit ou une augmentation de la consommation d'eau, qui pourrait indiquer un problème de santé.
+Le propriétaire peut consulter l’historique des distributions et les tendances d'utilisation de l’animal via l’application web, ce qui l’aide à surveiller la santé et les habitudes alimentaires de l'animal .
+ 
 #### 5. Connectivité et Sécurité : 
+
+Le distributeur est connecté à Internet via Wi-Fi, ce qui permet de le contrôler à distance et de synchroniser les données avec l'application web.
+La communication entre le distributeur et l'application est sécurisée, garantissant la confidentialité des informations du propriétaire et de son animal.
+En cas de coupure de connexion, le distributeur continue de fonctionner automatiquement selon les réglages prédéfinis, garantissant ainsi un service continu.
+
 ### Aspect Techniques 
+
+* **Composants Électroniques** : Le distributeur utilise un microcontrôleur (comme le Raspberry Pi Pico W) qui se connecte à divers capteurs, actionneurs, et modules de communication. Des capteurs de poids mesurent les niveaux de croquettes et d'eau, tandis qu'un moteur contrôle la distribution automatique.
+
+* **Interface Web** : L'application web permet un accès en temps réel aux données du distributeur et offre un contrôle total sur ses fonctionnalités. Les utilisateurs peuvent configurer les paramètres de distribution, recevoir des notifications et accéder aux rapports sur les habitudes de leur animal.
+
+* **Connectivité et Réseau** : La connexion Wi-Fi permet au distributeur d'échanger des informations avec l'application web et de rester accessible à distance.
 
 ## Maquettes ou schémas en support
 ### Modèle conceptuel 

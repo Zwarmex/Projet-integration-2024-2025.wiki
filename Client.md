@@ -1,9 +1,9 @@
-## A. Description du client
+## Description du client
 
 * Xavier Dubruille (à confirmer)
 
 
-## B. Desciption des utilisateurs cibles
+## Desciption des utilisateurs cibles
 
 Le projet peut satisfaire les besoins d'un panel relativement large de type de personnes ayant chacun des problématiques spécifiques : 
 
@@ -45,7 +45,7 @@ La fonctionnalité de collecte de données permet également de suivre les habit
 * Des passionnés de technologie ( comme nous 😉 ) qui aimerait intégrer ce bijou dans leur quotidien 
 * Besoin : Ils aiment la nouveauté et l'innovation, ce sont eux les premiers acheteurs en général car les premiers au courant. 
 
-## C. Liste des réunions avec le client + liste des questions préparées pour ces réunions + prises de notes de ces réunions
+## Liste des réunions avec le client + liste des questions préparées pour ces réunions + prises de notes de ces réunions
 
 Réunions Datées | Questions | Feedback |
 --- | ------------- | ---------------- |

@@ -19,10 +19,11 @@ Gaspard Derruine |MonsieurLoki | [Lien US] |
 ## Lien vers le résumé des activités
 
 ## Lien vers l'application
+[Pas encore disponible]
 
-## Lien vers le gestionnaire de sources
+## Lien vers notre github
 
-## Lien vers le gestionnaire de tâches
+## Lien vers notre backlog
 
 https://github.com/users/Zwarmex/projects/4 
 

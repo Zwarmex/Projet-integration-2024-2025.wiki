@@ -204,9 +204,36 @@ SmartPaws répond aux enjeux de consommation responsable en permettant une distr
 
 
 * Expliquez comment votre projet s’inscrit dans l’économie circulaire et est cohérent par rapport à au moins trois des boucles de l’économie circulaire (cfr les « R » de l’économie circulaire Power point sur Moodle)
-* Expliquez en quoi votre projet s'inscrit dans une démarche RSE : 
-   * soit au niveau de sa conception (eco-socio-conception & cycle de vie Cradle2Cradle)
-   * soit au niveau de sa fonctionnalité
+
+1. Réduire
+
+SmartPaws favorise une consommation responsable grâce à son système de distribution précise. Les capteurs permettent de doser exactement la quantité de nourriture et d’eau nécessaire pour chaque animal, évitant ainsi le gaspillage. Cette réduction des pertes profite à la fois aux propriétaires, qui diminuent leurs dépenses, et à l’environnement, en limitant la surproduction et l’accumulation de déchets alimentaires. Le produit est également conçu pour être économe en énergie, optimisant ainsi son impact global.
+
+2. Réutiliser
+
+La conception modulaire de SmartPaws facilite la maintenance et la réparation. Les différentes pièces (capteurs, mécanismes de distribution, composants électroniques) peuvent être remplacées ou réparées individuellement, prolongeant ainsi la durée de vie du produit. Cette approche encourage les utilisateurs à réparer plutôt que de jeter, réduisant les déchets électroniques et les coûts environnementaux liés à la fabrication de nouveaux appareils.
+
+3. Recycler
+
+SmartPaws est conçu avec une attention particulière à l’utilisation de matériaux recyclables. Les composants principaux (plastiques et métaux) sont sélectionnés pour être facilement recyclables à la fin de la vie du produit. En collaboration avec des partenaires locaux, SmartPaws propose un programme de reprise des anciens dispositifs, garantissant un recyclage responsable des matières premières et évitant la mise en décharge.
+
+4. Repensé (en bonus)
+
+SmartPaws repense complètement la façon dont les besoins des animaux domestiques sont gérés, en introduisant des technologies intelligentes et connectées dans un secteur où l’innovation était limitée. Cette approche permet non seulement de réduire les impacts environnementaux, mais aussi de sensibiliser les utilisateurs à des pratiques plus durables, comme l’optimisation de leurs achats alimentaires.
+
+## Expliquez en quoi votre projet s'inscrit dans une démarche RSE : 
+
+#### Au niveau de la fonctionnalité
+
+Les fonctionnalités de SmartPaws s’inscrivent dans une démarche responsable :
+
+* **Précision et efficacité** : En distribuant uniquement les quantités nécessaires de nourriture et d’eau, SmartPaws limite le gaspillage et encourage une consommation responsable.
+
+* **Sensibilisation des utilisateurs** : L’application connectée fournit des rapports sur les habitudes alimentaires des animaux, sensibilisant les propriétaires à une meilleure gestion de leurs ressources.
+
+* **Impact sociétal** : En promouvant la santé et le bien-être des animaux, le projet crée une valeur ajoutée qui bénéficie non seulement aux utilisateurs directs, mais aussi à la société dans son ensemble.
+
+
 * Intégrer la logique du Green-IT dans votre projet : Audit de votre site internet/application & décrire 3 actions minimum pour réduire l’impact au niveau du Green-IT.
 
 * Intégrer la logique de l'accessibilité numérique dans votre projet : 7 critères minimum

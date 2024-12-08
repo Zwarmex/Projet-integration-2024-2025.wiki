@@ -2,19 +2,6 @@
 Voici les consignes pour le cours : 
 
 Il faut rendre un rapport écrit au moment de votre présentation orale. 
-
-
-
-3. bonne santé et bien être (santé des animaux de compagnie) 
-4. education de qualité (éduquer les propriétaires d'animaux à veiller à l'alimentation de leurs petites boules de poils) 
-9. Industrie, innovation et infrastruction (le projet s'inscrit dans un contexte IoT, qui est un domaine qui est considéré comme innovant)
-10. Consommation et production responsable 
-
-
-
-
-Je serai présente dans votre jury fin décembre et vous coterai sur votre présentation orale. 
-
  
 # 1. Comprendre les besoins de la/les cibles
 * Décrire le/les profils ciblés (cfr le point 2, déjà fait de manière complète) 
@@ -25,6 +12,12 @@ Je serai présente dans votre jury fin décembre et vous coterai sur votre prés
 
 # 2. Inscrire votre projet dans une démarche RSE 
 * Expliquez en quoi votre projet répond à au moins un des ODD (cfr Dossier sur Moodle)
+```
+3. bonne santé et bien être (santé des animaux de compagnie) 
+4. education de qualité (éduquer les propriétaires d'animaux à veiller à l'alimentation de leurs petites boules de poils) 
+9. Industrie, innovation et infrastruction (le projet s'inscrit dans un contexte IoT, qui est un domaine qui est considéré comme innovant)
+10. Consommation et production responsable 
+```
 * Expliquez comment votre projet s’inscrit dans l’économie circulaire et est cohérent par rapport à au moins trois des boucles de l’économie circulaire (cfr les « R » de l’économie circulaire Power point sur Moodle)
 * Expliquez en quoi votre projet s'inscrit dans une démarche RSE : 
    * soit au niveau de sa conception (eco-socio-conception & cycle de vie Cradle2Cradle)

@@ -2,7 +2,11 @@ Un document expliquant la mise en place de la sécurité doit être fourni et jo
 * Analyse de sécurité, quels sont les risques, les contre-mesures, quels éléments à sécuriser, code, serveur, logicielle, DB, autres…
 * Résultats et interprétation des analyses de sécurité avec des outils adéquats.
 Un diagramme de flux de données est attendu
-
+```
+notes de lilian : à faire pour augmenter la sécurité 
+* gérer les requêtes cors 
+* limiter l'accès à la base de données une fois le projet déployé
+```
 
 Analyse de Sécurité du Projet SmartPaws
 

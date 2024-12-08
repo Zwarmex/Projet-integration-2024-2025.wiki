@@ -162,7 +162,7 @@ Ces utilisateurs sont attirés par l’innovation et les objets connectés.
 Ces différents profils montrent à quel point SmartPaws peut toucher un public varié, mais ils soulignent aussi l’importance de concevoir un produit intuitif, fiable et adaptable, tout en répondant à des préoccupations environnementales et sociétales.
 
 
-## Décrire, si vous pensez que c’est utile, le processus d'achat + les intervenants dans le processus (Consumer Journey).
+## Décrire le processus d'achat + les intervenants dans le processus (Consumer Journey).
 
 #### Processus d’achat et intervenants (Consumer Journey)
 

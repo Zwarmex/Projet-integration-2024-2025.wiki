@@ -171,13 +171,38 @@ Le processus d’achat de SmartPaws commence souvent par une phase de sensibilis
 
 
 # 2. Inscrire votre projet dans une démarche RSE 
-* Expliquez en quoi votre projet répond à au moins un des ODD (cfr Dossier sur Moodle)
-```
-3. bonne santé et bien être (santé des animaux de compagnie) 
-4. education de qualité (éduquer les propriétaires d'animaux à veiller à l'alimentation de leurs petites boules de poils) 
-9. Industrie, innovation et infrastruction (le projet s'inscrit dans un contexte IoT, qui est un domaine qui est considéré comme innovant)
-10. Consommation et production responsable 
-```
+## Expliquez en quoi votre projet répond à au moins un des ODD (cfr Dossier sur Moodle)
+
+### Inscription du projet SmartPaws dans une démarche RSE
+
+Le projet SmartPaws s’inscrit pleinement dans une démarche de Responsabilité Sociétale des Entreprises (RSE) en adressant plusieurs des Objectifs de Développement Durable (ODD).
+
+#### ODD 3 : Bonne santé et bien-être
+
+**Santé des animaux de compagnie**
+
+SmartPaws joue un rôle essentiel dans la promotion de la santé et du bien-être des animaux domestiques. En permettant une alimentation précise et adaptée aux besoins de chaque animal, le dispositif contribue à prévenir des problèmes de santé tels que l’obésité, les carences ou la déshydratation. De plus, grâce à la collecte et l’analyse de données comportementales, SmartPaws peut alerter les propriétaires en cas de changements d’habitudes alimentaires, qui peuvent être des signes précurseurs de maladies. Cela permet une prise en charge rapide et efficace, contribuant ainsi à la qualité de vie et à la longévité des animaux.
+
+#### ODD 4 : Éducation de qualité
+
+**Sensibilisation des propriétaires**
+
+SmartPaws ne se limite pas à distribuer de la nourriture : il joue un rôle éducatif en sensibilisant les propriétaires d’animaux à l’importance d’une alimentation équilibrée et adaptée. Grâce à son interface intuitive, les utilisateurs peuvent consulter des rapports détaillés sur les habitudes alimentaires de leur animal, ce qui leur permet d’adapter les portions et les fréquences selon les besoins réels. En intégrant des conseils et des bonnes pratiques sur l’application, SmartPaws contribue à éduquer les propriétaires et à renforcer leur responsabilité vis-à-vis de la santé de leur compagnon.
+
+#### ODD 9 : Industrie, innovation et infrastructure
+
+**Un projet innovant dans le contexte de l’IoT**
+
+SmartPaws s’inscrit pleinement dans la révolution de l’Internet des Objets (IoT), un secteur considéré comme un levier majeur d’innovation industrielle. Le projet repose sur l’intégration de capteurs intelligents, d’algorithmes de collecte de données et d’une connectivité avancée pour offrir une solution unique et performante. En promouvant l’utilisation de technologies de pointe, SmartPaws encourage le développement d’une infrastructure numérique durable et stimule l’écosystème technologique. Le projet met également en avant l’importance d’une conception adaptée aux besoins des utilisateurs finaux, garantissant ainsi une adoption plus large des solutions IoT.
+
+#### ODD 12 : Consommation et production responsables
+
+**Réduction du gaspillage**
+
+SmartPaws répond aux enjeux de consommation responsable en permettant une distribution précise des portions de nourriture et d’eau, évitant ainsi le gaspillage. Les capteurs embarqués ajustent automatiquement les quantités pour correspondre aux besoins de l’animal, réduisant les excès et les pertes. De plus, l’analyse des données permet d’optimiser les achats de nourriture en fonction des réels besoins, limitant ainsi la surconsommation. En favorisant une gestion efficace des ressources, SmartPaws contribue à une production et une consommation plus responsables, au bénéfice à la fois des utilisateurs et de l’environnement.
+
+
+
 * Expliquez comment votre projet s’inscrit dans l’économie circulaire et est cohérent par rapport à au moins trois des boucles de l’économie circulaire (cfr les « R » de l’économie circulaire Power point sur Moodle)
 * Expliquez en quoi votre projet s'inscrit dans une démarche RSE : 
    * soit au niveau de sa conception (eco-socio-conception & cycle de vie Cradle2Cradle)

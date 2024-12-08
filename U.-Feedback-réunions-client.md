@@ -24,7 +24,7 @@ On a discuté avec la cliente d'une fonctionnalité de distribution d'eau et de 
 
 La cliente n'a pas été séduite par la fonctionnalité, elle trouvait que ça ne faisait pas énormément de sens de rajouter une fonctionnalité aussi statique dans un projet ou tout le reste des fonctionnalités est automatisé et dynamique. Elle trouvait que ça faisait doublon avec la distribution automatique déjà implémentée. 
 
-Autre fonctionnalité autour de la quelle on a échangé était celle de détecter à chaque fois que l'animal mangeait dans la gamelle, pour ensuite le garder en mémoire et permettre à l'utilisateur de faire d'en savoir plus sur son animal comme par exemple le fait de savoir quelle type de croquettes 
+Autre fonctionnalité autour de la quelle on a échangé était celle de détecter à chaque fois que l'animal mangeait dans la gamelle, pour ensuite le garder en mémoire et permettre à l'utilisateur de faire d'en savoir plus sur son animal comme par exemple le fait de savoir quelle type de croquettes avait le plus de succès au près de son animal de compagnie.
 
 La cliente a été beaucoup plus enthousiaste pour cette fonctionnalité mais on l'a prévenue qu'on aurait peut-être pas le temps de l'implémenter d'ici la fin du projet. 
 

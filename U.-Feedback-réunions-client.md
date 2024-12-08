@@ -1,3 +1,9 @@
+# Réunion du 07/10/24
+
+[Notes réunion client](https://ephec-my.sharepoint.com/:f:/g/personal/he202051_students_ephec_be/Eloy3WZ9QZBDsLYPG9oIq1sBuZZZRa-HgzhXEGBIgvPLCQ?e=GtrBFW)
+
+
+
 # Réunion du 24/10/24 
 ### ORDRE DU JOUR : Actualisation du statut du client
 

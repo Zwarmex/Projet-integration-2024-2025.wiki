@@ -3,7 +3,7 @@
 
 Changement de client, on a décidé en groupe et en accord avec Mr Dubruille, de changer de client. 
 
-Les raisons étant qu'il n'avait pas envie de tenir le mauvais rôle et de jouer le faux client 
+La raison étant qu'il n'avait pas envie de tenir le mauvais rôle et de jouer le faux client 
 Un nouveau client partant à été trouvée dans la journée 
 
 # Réunion du 14/11/24 
@@ -20,6 +20,15 @@ Je cite la cliente : _Qu'il soit nourri, c'est bien mais à quoi bon s'il est se
 # Réunion du 05/12/24 
 ### ORDRE DU JOUR : Discussion autour d'une fonctionnalité 
 
+On a discuté avec la cliente d'une fonctionnalité de distribution d'eau et de croquettes basé sur un horaire prédéfini par l'utilisateur. 
+
+La cliente n'a pas été séduite par la fonctionnalité, elle trouvait que ça ne faisait pas énormément de sens de rajouter une fonctionnalité aussi statique dans un projet ou tout le reste des fonctionnalités est automatisé et dynamique. Elle trouvait que ça faisait doublon avec la distribution automatique déjà implémentée. 
+
+Autre fonctionnalité autour de la quelle on a échangé était celle de détecter à chaque fois que l'animal mangeait dans la gamelle, pour ensuite le garder en mémoire et permettre à l'utilisateur de faire d'en savoir plus sur son animal comme par exemple le fait de savoir quelle type de croquettes 
+
+La cliente a été beaucoup plus enthousiaste pour cette fonctionnalité mais on l'a prévenue qu'on aurait peut-être pas le temps de l'implémenter d'ici la fin du projet. 
+
+
 # Réunion du 08/12/24 
 ### ORDRE DU JOUR : Présentation du site déployé
 
@@ -34,5 +43,6 @@ Les boutons concernés sont :
 - `Donner Nourriture`
 - `Donner Eau`
 - `Donner Friandise`
+
 La Cliente trouve le terme _Donner_ un peu agressif et réducteur pour le statut de l'animal
 
